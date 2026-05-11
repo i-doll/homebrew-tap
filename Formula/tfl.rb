@@ -14,12 +14,12 @@ class Tfl < Formula
     end
   end
 
-  on_linux do
-    on_intel do
-      url "https://github.com/i-doll/tfl/releases/download/v0.7.1/tfl-v0.7.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0567240490b427907face42b67e01d49184a71272fc282df4262a56ed28d0bb2"
-    end
-  end
+#  on_linux do
+#    on_intel do
+#      url "https://github.com/i-doll/tfl/releases/download/v0.7.1/tfl-v0.7.1-x86_64-unknown-linux-gnu.tar.gz"
+#      sha256 "0567240490b427907face42b67e01d49184a71272fc282df4262a56ed28d0bb2"
+#    end
+#  end
 
   def install
     bin.install "tfl"
